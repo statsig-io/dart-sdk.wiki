@@ -1,5 +1,3 @@
-Bump Version
-
 Update version in `pubspec.yaml` and in `statsig_metadata.dart`
 
 
